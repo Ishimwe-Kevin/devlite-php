@@ -1,0 +1,10 @@
+{
+  "name": "@devlite/php",
+  "version": "1.0.0",
+  "description": "DevLite PHP SDK — Error tracking and performance monitoring for PHP applications",
+  "author": { "name": "Kevin Ishimwe", "url": "https://github.com/Ishimwe-Kevin" },
+  "license": "MIT",
+  "keywords": ["devlite", "monitoring", "observability", "apm", "php", "laravel", "symfony", "wordpress"],
+  "homepage": "https://devlite.dev",
+  "type": "module"
+}

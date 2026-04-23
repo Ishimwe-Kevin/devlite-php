@@ -1,0 +1,43 @@
+{
+    "name": "devlite/php",
+    "description": "DevLite PHP SDK — Error tracking and performance monitoring for PHP applications",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "DevLite\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Kevin Ishimwe",
+            "email": "ishimwekevin2007@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^7.4|^8.0"
+    },
+    "suggest": {
+        "illuminate/framework": "For Laravel integration",
+        "symfony/http-kernel": "For Symfony integration"
+    },
+    "keywords": [
+        "devlite",
+        "monitoring",
+        "observability",
+        "apm",
+        "error-tracking",
+        "php",
+        "laravel",
+        "symfony",
+        "wordpress",
+        "codeigniter",
+        "yii",
+        "cakephp"
+    ],
+    "homepage": "https://devlite.dev",
+    "support": {
+        "issues": "https://github.com/kevinishimwe/devlite/issues",
+        "source": "https://github.com/kevinishimwe/devlite"
+    }
+}
